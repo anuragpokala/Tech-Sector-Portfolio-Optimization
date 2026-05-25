@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Data exports (backtests, metrics, strategy comparisons)
+*.csv
+*.xlsx
+*.xls
+
+# Exception: public example template only (no real positions)
+!stocks.example.xlsx
+
+# Local portfolio holdings (tickers, weights, share counts, dollar values)
+stocks.xlsx
+**/stocks.xlsx
+**/holdings*.xlsx
+**/positions*.xlsx
+**/portfolio_*.xlsx
+portfolio_backtest_data.xlsx
+portfolio_cumulative_returns.xlsx
+tech_optimization.xlsx
+
+# Generated outputs
+outputs/
+notebooks/outputs/
+
+# Legacy / duplicate notebooks at repo root (may contain executed outputs)
+Optimizers-RP*.ipynb
+
+# Notebook backups (may contain executed outputs with sensitive data)
+*.bak
+*.bak*
+
+# Raw data directory
+data/
